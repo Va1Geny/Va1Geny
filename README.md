@@ -12,4 +12,5 @@ backend / infra. python, c++, docker, linux servers.
 - digging into post-quantum crypto (ML-KEM / ML-DSA)
 - building [masthead](https://github.com/Va1Geny/masthead), a dynamic island for windows for people who live in terminals
 
-`python · c++ · docker · fastapi · postgres`
+`python · c++ · docker · fastapi · postgres`<br>
+`cryptography · pqc · linux security`
